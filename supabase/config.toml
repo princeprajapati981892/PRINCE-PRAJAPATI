@@ -1,0 +1,4 @@
+project_id = "workalert"
+
+[functions.send-reminders]
+verify_jwt = false

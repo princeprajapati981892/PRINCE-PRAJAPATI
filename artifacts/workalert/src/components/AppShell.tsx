@@ -121,7 +121,7 @@ export default function AppShell({
   return (
     <div className="min-h-screen bg-background text-foreground">
       {/* Sidebar (desktop) */}
-      <aside className="hidden md:flex fixed inset-y-0 left-0 z-40 w-60 flex-col bg-sidebar p-4 border-r border-border">
+      <aside className="hidden md:flex fixed inset-y-0 left-0 z-40 w-60 flex-col bg-card p-4 border-r border-border">
         <div className="flex items-center gap-2 px-2 py-3 mb-4">
           <div className="h-8 w-8 rounded-lg bg-primary flex items-center justify-center shrink-0">
             <BellRing className="h-4 w-4 text-primary-foreground" />

@@ -53,8 +53,8 @@ export async function subscribeToPush(
     if (!res.ok) {
       return { ok: false, error: `Could not load push settings (${res.status}).` };
     }
-    const config = await res.json();
-    if (!config.vapidPublicKey) {
+    const cfg = await res.json();
+    if (!cfg.vapidPublicKey) {
       return { ok: false, error: "Push settings are not configured yet." };
     }
 
@@ -62,7 +62,7 @@ export async function subscribeToPush(
     if (!sub) {
       sub = await reg.pushManager.subscribe({
         userVisibleOnly: true,
-        applicationServerKey: urlBase64ToUint8Array(config.vapidPublicKey),
+        applicationServerKey: urlBase64ToUint8Array(cfg.vapidPublicKey),
       });
     }
     const json = sub.toJSON();
